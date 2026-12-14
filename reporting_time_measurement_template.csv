@@ -1,0 +1,4 @@
+Measurement,Minutes,How_to_measure
+Manual baseline,60,Measure the time to complete a representative report manually (minutes).
+Automated workflow,,"After building and refreshing Power Query, record the actual elapsed time (minutes)."
+Time reduction %,,Calculate (baseline minutes - automated minutes) / baseline minutes.

@@ -1,0 +1,1201 @@
+Record_ID,Report_Date,Department,Team,Items_Received,Items_Completed,Items_Pending,Processing_Status
+OPS00001,2026-01-29,Operations,Team C,37,11,26,On Time
+OPS00002,2026-03-04,Customer Support,Team C,44,29,15,Delayed
+OPS00003,2026-03-05,Billing,Team A,12,8,4,On Time
+OPS00004,2026-02-15,Operations,Team C,21,18,3,On Time
+OPS00005,2026-01-04,Operations,Team C,63,18,45,On Time
+OPS00006,2026-01-13,Technical Support,Team B,78,15,63,Delayed
+OPS00007,2026-02-04,Customer Support,Team C,61,3,58,Delayed
+OPS00008,2026-03-26,Billing,Team B,26,10,16,Delayed
+OPS00009,2026-02-05,Technical Support,Team B,32,22,10,Delayed
+OPS00010,2026-02-10,Billing,Team C,14,8,6,On Time
+OPS00011,2026-02-07,Billing,Team B,21,15,6,On Time
+OPS00012,2026-02-07,Technical Support,Team C,31,12,19,On Time
+OPS00013,2026-03-12,Customer Support,Team C,44,31,13,Delayed
+OPS00014,2026-02-13,Operations,Team A,42,12,30,On Time
+OPS00015,2026-03-19,Technical Support,Team A,72,39,33,Delayed
+OPS00016,2026-02-27,Operations,Team B,42,2,40,On Time
+OPS00017,2026-01-20,Technical Support,Team A,61,48,13,Delayed
+OPS00018,2026-03-13,Technical Support,Team C,49,46,3,On Time
+OPS00019,2026-01-12,Billing,Team A,37,12,25,Delayed
+OPS00020,2026-01-10,Technical Support,Team A,40,0,40,On Time
+OPS00021,2026-01-15,Technical Support,Team B,43,2,41,On Time
+OPS00022,2026-01-30,Operations,Team A,31,27,4,On Time
+OPS00023,2026-01-17,Billing,Team B,26,9,17,Delayed
+OPS00024,2026-03-01,Operations,Team A,15,14,1,On Time
+OPS00025,2026-02-22,Technical Support,Team B,33,29,4,On Time
+OPS00026,2026-03-29,Billing,Team B,61,45,16,Delayed
+OPS00027,2026-01-29,Operations,Team A,48,4,44,On Time
+OPS00028,2026-03-26,Operations,Team A,49,47,2,On Time
+OPS00029,2026-01-21,Technical Support,Team B,20,1,19,On Time
+OPS00030,2026-01-10,Billing,Team B,55,25,30,On Time
+OPS00031,2026-02-01,Technical Support,Team C,62,42,20,Delayed
+OPS00032,2026-02-18,Operations,Team B,49,3,46,Delayed
+OPS00033,2026-03-24,Operations,Team C,29,3,26,On Time
+OPS00034,2026-01-30,Technical Support,Team C,61,8,53,Delayed
+OPS00035,2026-01-08,Customer Support,Team A,29,20,9,On Time
+OPS00036,2026-03-24,Operations,Team C,16,15,1,Delayed
+OPS00037,2026-03-16,Billing,Team C,68,52,16,On Time
+OPS00038,2026-03-10,Customer Support,Team C,43,38,5,Delayed
+OPS00039,2026-03-22,Technical Support,Team C,61,59,2,Delayed
+OPS00040,2026-01-15,Customer Support,Team B,44,12,32,Delayed
+OPS00041,2026-02-21,Operations,Team C,79,0,79,Delayed
+OPS00042,2026-02-21,Customer Support,Team B,54,48,6,On Time
+OPS00043,2026-02-10,Technical Support,Team B,30,2,28,Delayed
+OPS00044,2026-01-28,Customer Support,Team C,22,21,1,On Time
+OPS00045,2026-01-22,Technical Support,Team A,12,0,12,Delayed
+OPS00046,2026-01-27,Customer Support,Team A,71,16,55,Delayed
+OPS00047,2026-03-25,Customer Support,Team A,27,14,13,Delayed
+OPS00048,2026-01-19,Operations,Team B,24,9,15,On Time
+OPS00049,2026-03-20,Customer Support,Team C,23,20,3,On Time
+OPS00050,2026-01-29,Billing,Team A,44,29,15,On Time
+OPS00051,2026-02-07,Technical Support,Team C,33,10,23,On Time
+OPS00052,2026-01-07,Billing,Team C,23,7,16,On Time
+OPS00053,2026-03-18,Operations,Team B,74,7,67,Delayed
+OPS00054,2026-03-06,Customer Support,Team C,10,8,2,On Time
+OPS00055,2026-02-12,Billing,Team C,67,57,10,On Time
+OPS00056,2026-03-03,Technical Support,Team C,59,31,28,On Time
+OPS00057,2026-01-09,Technical Support,Team A,51,33,18,Delayed
+OPS00058,2026-02-15,Customer Support,Team B,55,53,2,On Time
+OPS00059,2026-03-02,Billing,Team C,71,16,55,On Time
+OPS00060,2026-02-13,Customer Support,Team C,25,22,3,On Time
+OPS00061,2026-01-02,Technical Support,Team A,60,39,21,On Time
+OPS00062,2026-03-31,Operations,Team B,55,27,28,On Time
+OPS00063,2026-01-24,Technical Support,Team B,37,2,35,On Time
+OPS00064,2026-02-28,Operations,Team C,44,20,24,On Time
+OPS00065,2026-01-20,Customer Support,Team A,53,9,44,Delayed
+OPS00066,2026-03-16,Technical Support,Team B,50,44,6,Delayed
+OPS00067,2026-02-11,Technical Support,Team A,28,7,21,On Time
+OPS00068,2026-02-08,Customer Support,Team C,18,9,9,Delayed
+OPS00069,2026-01-14,Billing,Team C,13,2,11,On Time
+OPS00070,2026-01-24,Operations,Team A,21,6,15,On Time
+OPS00071,2026-02-26,Customer Support,Team C,31,20,11,On Time
+OPS00072,2026-02-08,Customer Support,Team C,41,26,15,Delayed
+OPS00073,2026-01-04,Operations,Team A,74,67,7,On Time
+OPS00074,2026-03-01,Billing,Team C,74,4,70,On Time
+OPS00075,2026-02-14,Billing,Team C,22,3,19,On Time
+OPS00076,2026-03-03,Technical Support,Team A,69,41,28,Delayed
+OPS00077,2026-03-07,Customer Support,Team B,27,12,15,Delayed
+OPS00078,2026-03-24,Customer Support,Team B,13,9,4,Delayed
+OPS00079,2026-01-08,Operations,Team C,27,27,0,Delayed
+OPS00080,2026-01-29,Operations,Team B,60,26,34,Delayed
+OPS00081,2026-03-07,Technical Support,Team B,34,29,5,On Time
+OPS00082,2026-01-01,Billing,Team B,14,6,8,On Time
+OPS00083,2026-01-03,Technical Support,Team A,44,27,17,On Time
+OPS00084,2026-03-23,Technical Support,Team C,16,10,6,On Time
+OPS00085,2026-01-01,Operations,Team C,68,66,2,On Time
+OPS00086,2026-01-07,Customer Support,Team C,42,10,32,On Time
+OPS00087,2026-02-24,Operations,Team C,34,30,4,On Time
+OPS00088,2026-01-11,Customer Support,Team C,74,38,36,On Time
+OPS00089,2026-03-16,Customer Support,Team A,71,71,0,On Time
+OPS00090,2026-01-07,Technical Support,Team A,45,44,1,Delayed
+OPS00091,2026-01-23,Customer Support,Team B,33,17,16,On Time
+OPS00092,2026-03-12,Operations,Team C,73,1,72,Delayed
+OPS00093,2026-03-18,Operations,Team C,36,11,25,On Time
+OPS00094,2026-02-04,Operations,Team C,35,27,8,On Time
+OPS00095,2026-03-13,Operations,Team B,25,16,9,Delayed
+OPS00096,2026-01-06,Operations,Team C,57,51,6,On Time
+OPS00097,2026-01-28,Billing,Team A,23,13,10,Delayed
+OPS00098,2026-03-25,Customer Support,Team C,80,61,19,Delayed
+OPS00099,2026-03-24,Customer Support,Team B,68,43,25,On Time
+OPS00100,2026-02-04,Operations,Team C,27,27,0,On Time
+OPS00101,2026-03-06,Operations,Team A,72,66,6,Delayed
+OPS00102,2026-01-09,Customer Support,Team A,80,11,69,On Time
+OPS00103,2026-03-04,Operations,Team C,49,19,30,On Time
+OPS00104,2026-01-27,Customer Support,Team C,12,7,5,Delayed
+OPS00105,2026-03-05,Operations,Team B,36,6,30,On Time
+OPS00106,2026-02-27,Technical Support,Team C,31,5,26,Delayed
+OPS00107,2026-03-08,Billing,Team B,37,29,8,On Time
+OPS00108,2026-03-12,Billing,Team A,18,2,16,Delayed
+OPS00109,2026-01-21,Billing,Team B,54,5,49,On Time
+OPS00110,2026-01-04,Billing,Team B,43,33,10,On Time
+OPS00111,2026-03-10,Billing,Team C,74,20,54,On Time
+OPS00112,2026-02-04,Customer Support,Team B,29,29,0,On Time
+OPS00113,2026-01-28,Billing,Team B,11,8,3,On Time
+OPS00114,2026-01-16,Operations,Team B,63,10,53,Delayed
+OPS00115,2026-01-10,Customer Support,Team B,62,22,40,On Time
+OPS00116,2026-03-17,Operations,Team A,46,26,20,Delayed
+OPS00117,2026-02-23,Technical Support,Team C,51,22,29,Delayed
+OPS00118,2026-02-12,Operations,Team C,52,6,46,Delayed
+OPS00119,2026-01-01,Technical Support,Team B,76,48,28,On Time
+OPS00120,2026-02-01,Operations,Team B,27,15,12,Delayed
+OPS00121,2026-01-11,Operations,Team C,37,11,26,Delayed
+OPS00122,2026-03-16,Billing,Team B,19,14,5,On Time
+OPS00123,2026-03-12,Technical Support,Team A,39,6,33,Delayed
+OPS00124,2026-02-06,Technical Support,Team B,17,10,7,On Time
+OPS00125,2026-03-29,Billing,Team B,31,19,12,Delayed
+OPS00126,2026-03-20,Customer Support,Team B,39,24,15,On Time
+OPS00127,2026-01-06,Operations,Team A,18,13,5,Delayed
+OPS00128,2026-03-14,Customer Support,Team C,78,47,31,On Time
+OPS00129,2026-03-03,Customer Support,Team B,49,6,43,Delayed
+OPS00130,2026-02-02,Operations,Team C,38,30,8,Delayed
+OPS00131,2026-01-14,Billing,Team B,41,37,4,Delayed
+OPS00132,2026-01-12,Billing,Team B,31,4,27,Delayed
+OPS00133,2026-01-02,Technical Support,Team B,46,0,46,On Time
+OPS00134,2026-01-09,Operations,Team B,71,34,37,Delayed
+OPS00135,2026-03-07,Technical Support,Team B,30,4,26,On Time
+OPS00136,2026-01-29,Technical Support,Team C,74,42,32,Delayed
+OPS00137,2026-02-06,Billing,Team B,12,6,6,On Time
+OPS00138,2026-03-29,Operations,Team C,79,12,67,Delayed
+OPS00139,2026-02-26,Customer Support,Team C,24,14,10,On Time
+OPS00140,2026-01-30,Customer Support,Team C,15,2,13,Delayed
+OPS00141,2026-03-11,Customer Support,Team C,29,26,3,On Time
+OPS00142,2026-01-06,Operations,Team B,52,13,39,Delayed
+OPS00143,2026-03-18,Customer Support,Team A,49,27,22,Delayed
+OPS00144,2026-03-21,Operations,Team B,57,0,57,On Time
+OPS00145,2026-01-28,Customer Support,Team A,25,22,3,Delayed
+OPS00146,2026-01-08,Billing,Team A,64,62,2,Delayed
+OPS00147,2026-01-04,Technical Support,Team B,14,11,3,Delayed
+OPS00148,2026-03-29,Billing,Team B,38,0,38,On Time
+OPS00149,2026-02-28,Billing,Team C,73,59,14,Delayed
+OPS00150,2026-03-10,Customer Support,Team C,15,3,12,On Time
+OPS00151,2026-03-10,Operations,Team B,75,28,47,On Time
+OPS00152,2026-02-23,Technical Support,Team C,50,31,19,On Time
+OPS00153,2026-03-29,Operations,Team A,80,27,53,On Time
+OPS00154,2026-03-26,Billing,Team B,34,29,5,On Time
+OPS00155,2026-01-28,Technical Support,Team C,48,24,24,On Time
+OPS00156,2026-02-10,Operations,Team C,36,13,23,On Time
+OPS00157,2026-03-07,Technical Support,Team A,37,35,2,On Time
+OPS00158,2026-02-23,Operations,Team A,48,34,14,Delayed
+OPS00159,2026-03-03,Operations,Team B,73,59,14,Delayed
+OPS00160,2026-01-25,Operations,Team C,36,28,8,Delayed
+OPS00161,2026-03-15,Operations,Team A,46,16,30,On Time
+OPS00162,2026-02-03,Billing,Team B,36,22,14,On Time
+OPS00163,2026-01-18,Billing,Team C,55,37,18,Delayed
+OPS00164,2026-02-18,Billing,Team A,46,15,31,On Time
+OPS00165,2026-02-14,Billing,Team B,45,24,21,Delayed
+OPS00166,2026-02-10,Operations,Team A,70,33,37,On Time
+OPS00167,2026-02-19,Billing,Team B,70,43,27,Delayed
+OPS00168,2026-02-17,Technical Support,Team A,50,34,16,Delayed
+OPS00169,2026-03-17,Technical Support,Team A,44,13,31,Delayed
+OPS00170,2026-01-28,Operations,Team A,66,11,55,Delayed
+OPS00171,2026-01-05,Customer Support,Team A,18,4,14,On Time
+OPS00172,2026-01-06,Technical Support,Team B,16,13,3,On Time
+OPS00173,2026-02-10,Billing,Team A,69,32,37,Delayed
+OPS00174,2026-03-29,Technical Support,Team B,14,11,3,On Time
+OPS00175,2026-01-17,Billing,Team A,30,2,28,Delayed
+OPS00176,2026-02-24,Technical Support,Team B,76,58,18,Delayed
+OPS00177,2026-02-06,Billing,Team B,29,0,29,On Time
+OPS00178,2026-03-28,Operations,Team C,19,3,16,On Time
+OPS00179,2026-02-25,Customer Support,Team C,13,11,2,Delayed
+OPS00180,2026-01-29,Customer Support,Team A,11,5,6,On Time
+OPS00181,2026-01-30,Operations,Team C,70,56,14,On Time
+OPS00182,2026-01-27,Billing,Team B,77,12,65,On Time
+OPS00183,2026-02-14,Customer Support,Team C,54,8,46,On Time
+OPS00184,2026-01-27,Operations,Team C,21,10,11,Delayed
+OPS00185,2026-03-21,Customer Support,Team C,76,20,56,Delayed
+OPS00186,2026-02-21,Technical Support,Team C,29,11,18,Delayed
+OPS00187,2026-02-24,Technical Support,Team C,22,1,21,On Time
+OPS00188,2026-02-06,Customer Support,Team C,13,11,2,On Time
+OPS00189,2026-03-14,Billing,Team C,24,22,2,On Time
+OPS00190,2026-03-08,Technical Support,Team B,48,11,37,Delayed
+OPS00191,2026-02-03,Billing,Team C,63,37,26,On Time
+OPS00192,2026-03-29,Technical Support,Team A,15,7,8,On Time
+OPS00193,2026-01-04,Operations,Team B,77,18,59,On Time
+OPS00194,2026-03-02,Operations,Team A,33,22,11,On Time
+OPS00195,2026-02-27,Billing,Team C,28,5,23,Delayed
+OPS00196,2026-01-15,Customer Support,Team C,67,53,14,Delayed
+OPS00197,2026-01-23,Billing,Team C,54,31,23,Delayed
+OPS00198,2026-02-15,Technical Support,Team B,19,6,13,Delayed
+OPS00199,2026-02-09,Technical Support,Team A,24,1,23,On Time
+OPS00200,2026-02-14,Operations,Team C,63,53,10,Delayed
+OPS00201,2026-01-20,Operations,Team B,62,62,0,On Time
+OPS00202,2026-01-23,Operations,Team A,73,52,21,Delayed
+OPS00203,2026-02-10,Operations,Team C,73,44,29,On Time
+OPS00204,2026-01-13,Customer Support,Team A,54,40,14,Delayed
+OPS00205,2026-03-18,Technical Support,Team C,32,30,2,On Time
+OPS00206,2026-01-17,Operations,Team A,12,12,0,Delayed
+OPS00207,2026-01-04,Operations,Team A,30,19,11,Delayed
+OPS00208,2026-01-20,Billing,Team C,17,7,10,Delayed
+OPS00209,2026-01-19,Customer Support,Team A,24,4,20,Delayed
+OPS00210,2026-02-01,Technical Support,Team A,49,20,29,On Time
+OPS00211,2026-01-30,Operations,Team A,73,60,13,On Time
+OPS00212,2026-03-11,Billing,Team A,55,22,33,On Time
+OPS00213,2026-01-02,Technical Support,Team C,19,6,13,Delayed
+OPS00214,2026-01-11,Technical Support,Team B,17,9,8,On Time
+OPS00215,2026-02-17,Technical Support,Team B,25,2,23,Delayed
+OPS00216,2026-03-28,Billing,Team A,50,20,30,Delayed
+OPS00217,2026-03-10,Customer Support,Team C,50,49,1,On Time
+OPS00218,2026-02-02,Technical Support,Team B,18,5,13,On Time
+OPS00219,2026-02-12,Operations,Team A,38,38,0,On Time
+OPS00220,2026-03-10,Operations,Team C,21,18,3,Delayed
+OPS00221,2026-03-19,Billing,Team C,51,34,17,On Time
+OPS00222,2026-03-23,Billing,Team A,11,7,4,On Time
+OPS00223,2026-03-08,Operations,Team B,35,3,32,Delayed
+OPS00224,2026-03-17,Operations,Team B,27,22,5,On Time
+OPS00225,2026-03-13,Technical Support,Team A,48,42,6,On Time
+OPS00226,2026-01-28,Customer Support,Team B,62,25,37,Delayed
+OPS00227,2026-03-23,Billing,Team B,76,2,74,Delayed
+OPS00228,2026-02-03,Operations,Team C,46,23,23,Delayed
+OPS00229,2026-02-25,Operations,Team B,67,63,4,On Time
+OPS00230,2026-03-02,Operations,Team B,47,29,18,Delayed
+OPS00231,2026-01-12,Operations,Team B,18,4,14,Delayed
+OPS00232,2026-03-07,Operations,Team B,53,20,33,On Time
+OPS00233,2026-03-26,Billing,Team C,27,0,27,Delayed
+OPS00234,2026-03-01,Billing,Team B,77,19,58,On Time
+OPS00235,2026-02-05,Operations,Team C,26,2,24,Delayed
+OPS00236,2026-01-09,Operations,Team B,17,9,8,Delayed
+OPS00237,2026-01-29,Customer Support,Team C,37,22,15,Delayed
+OPS00238,2026-02-28,Technical Support,Team A,38,21,17,On Time
+OPS00239,2026-01-21,Customer Support,Team C,34,23,11,Delayed
+OPS00240,2026-02-15,Billing,Team C,60,2,58,Delayed
+OPS00241,2026-01-31,Customer Support,Team A,15,9,6,Delayed
+OPS00242,2026-02-19,Operations,Team B,17,9,8,Delayed
+OPS00243,2026-03-30,Billing,Team B,16,9,7,On Time
+OPS00244,2026-01-31,Customer Support,Team C,30,24,6,Delayed
+OPS00245,2026-02-20,Technical Support,Team A,43,10,33,Delayed
+OPS00246,2026-02-25,Operations,Team B,21,5,16,On Time
+OPS00247,2026-01-05,Billing,Team B,33,30,3,On Time
+OPS00248,2026-01-21,Billing,Team C,65,23,42,Delayed
+OPS00249,2026-02-01,Operations,Team A,79,13,66,Delayed
+OPS00250,2026-01-10,Customer Support,Team C,14,3,11,Delayed
+OPS00251,2026-01-14,Technical Support,Team B,39,25,14,On Time
+OPS00252,2026-02-27,Customer Support,Team C,63,59,4,Delayed
+OPS00253,2026-01-18,Billing,Team B,53,15,38,On Time
+OPS00254,2026-03-08,Billing,Team B,39,9,30,On Time
+OPS00255,2026-01-16,Customer Support,Team B,57,45,12,On Time
+OPS00256,2026-03-06,Billing,Team B,38,17,21,On Time
+OPS00257,2026-03-29,Customer Support,Team B,49,47,2,On Time
+OPS00258,2026-01-12,Customer Support,Team B,49,21,28,Delayed
+OPS00259,2026-01-07,Operations,Team C,73,34,39,On Time
+OPS00260,2026-01-16,Operations,Team A,62,42,20,Delayed
+OPS00261,2026-03-11,Operations,Team B,35,34,1,On Time
+OPS00262,2026-01-03,Billing,Team B,41,19,22,Delayed
+OPS00263,2026-02-25,Billing,Team B,47,2,45,Delayed
+OPS00264,2026-03-17,Customer Support,Team B,36,23,13,Delayed
+OPS00265,2026-01-25,Technical Support,Team C,48,24,24,Delayed
+OPS00266,2026-03-31,Billing,Team C,62,61,1,Delayed
+OPS00267,2026-03-21,Technical Support,Team A,51,35,16,On Time
+OPS00268,2026-01-16,Customer Support,Team A,41,20,21,Delayed
+OPS00269,2026-01-28,Billing,Team B,72,27,45,Delayed
+OPS00270,2026-03-16,Customer Support,Team B,37,22,15,On Time
+OPS00271,2026-03-15,Billing,Team B,11,5,6,On Time
+OPS00272,2026-02-18,Billing,Team C,12,5,7,On Time
+OPS00273,2026-01-17,Customer Support,Team C,67,13,54,On Time
+OPS00274,2026-01-29,Customer Support,Team A,70,49,21,Delayed
+OPS00275,2026-03-01,Billing,Team B,72,31,41,On Time
+OPS00276,2026-02-05,Customer Support,Team B,19,16,3,Delayed
+OPS00277,2026-03-07,Billing,Team A,70,17,53,Delayed
+OPS00278,2026-01-06,Technical Support,Team B,51,6,45,Delayed
+OPS00279,2026-03-02,Operations,Team C,60,54,6,Delayed
+OPS00280,2026-03-23,Technical Support,Team A,21,3,18,Delayed
+OPS00281,2026-01-11,Billing,Team A,38,23,15,Delayed
+OPS00282,2026-03-24,Operations,Team C,46,24,22,On Time
+OPS00283,2026-01-13,Technical Support,Team C,12,12,0,Delayed
+OPS00284,2026-01-14,Billing,Team B,16,11,5,On Time
+OPS00285,2026-01-30,Technical Support,Team C,35,10,25,On Time
+OPS00286,2026-01-26,Technical Support,Team A,27,21,6,On Time
+OPS00287,2026-03-22,Technical Support,Team B,73,9,64,Delayed
+OPS00288,2026-01-16,Customer Support,Team C,69,16,53,Delayed
+OPS00289,2026-03-09,Customer Support,Team C,35,32,3,On Time
+OPS00290,2026-01-23,Customer Support,Team C,36,32,4,On Time
+OPS00291,2026-03-19,Operations,Team C,22,18,4,Delayed
+OPS00292,2026-03-24,Customer Support,Team A,24,0,24,Delayed
+OPS00293,2026-01-02,Technical Support,Team B,45,34,11,Delayed
+OPS00294,2026-01-18,Technical Support,Team C,37,18,19,Delayed
+OPS00295,2026-02-23,Billing,Team B,19,7,12,On Time
+OPS00296,2026-03-06,Technical Support,Team A,75,40,35,On Time
+OPS00297,2026-01-13,Billing,Team C,23,18,5,On Time
+OPS00298,2026-01-21,Operations,Team B,30,2,28,Delayed
+OPS00299,2026-03-08,Technical Support,Team B,40,4,36,Delayed
+OPS00300,2026-02-26,Billing,Team C,63,60,3,On Time
+OPS00301,2026-02-20,Customer Support,Team A,35,30,5,Delayed
+OPS00302,2026-01-29,Customer Support,Team C,43,31,12,On Time
+OPS00303,2026-03-16,Customer Support,Team B,61,54,7,On Time
+OPS00304,2026-03-23,Operations,Team B,23,23,0,On Time
+OPS00305,2026-01-09,Billing,Team A,30,15,15,Delayed
+OPS00306,2026-03-10,Operations,Team A,48,42,6,Delayed
+OPS00307,2026-01-05,Customer Support,Team C,51,34,17,Delayed
+OPS00308,2026-03-15,Billing,Team B,38,19,19,Delayed
+OPS00309,2026-01-19,Customer Support,Team A,38,9,29,Delayed
+OPS00310,2026-01-28,Operations,Team B,35,35,0,On Time
+OPS00311,2026-02-21,Customer Support,Team C,29,10,19,On Time
+OPS00312,2026-01-22,Operations,Team C,52,38,14,On Time
+OPS00313,2026-03-16,Technical Support,Team C,10,2,8,On Time
+OPS00314,2026-02-27,Operations,Team B,41,23,18,On Time
+OPS00315,2026-01-27,Customer Support,Team B,74,27,47,On Time
+OPS00316,2026-02-17,Operations,Team C,64,46,18,On Time
+OPS00317,2026-01-04,Billing,Team C,47,24,23,Delayed
+OPS00318,2026-02-20,Operations,Team B,40,19,21,On Time
+OPS00319,2026-01-13,Customer Support,Team A,76,38,38,On Time
+OPS00320,2026-02-22,Customer Support,Team B,45,24,21,Delayed
+OPS00321,2026-03-05,Technical Support,Team A,11,7,4,On Time
+OPS00322,2026-01-17,Operations,Team C,38,14,24,Delayed
+OPS00323,2026-02-26,Operations,Team A,54,21,33,Delayed
+OPS00324,2026-03-11,Customer Support,Team A,47,47,0,Delayed
+OPS00325,2026-01-08,Customer Support,Team B,63,30,33,On Time
+OPS00326,2026-01-01,Technical Support,Team A,21,19,2,Delayed
+OPS00327,2026-03-29,Technical Support,Team C,71,48,23,Delayed
+OPS00328,2026-01-06,Customer Support,Team A,33,26,7,On Time
+OPS00329,2026-03-31,Billing,Team A,41,11,30,On Time
+OPS00330,2026-02-26,Operations,Team A,12,4,8,On Time
+OPS00331,2026-01-17,Billing,Team C,64,47,17,On Time
+OPS00332,2026-03-17,Customer Support,Team A,41,33,8,On Time
+OPS00333,2026-03-09,Customer Support,Team B,56,51,5,Delayed
+OPS00334,2026-02-09,Billing,Team B,72,15,57,On Time
+OPS00335,2026-01-12,Customer Support,Team A,22,10,12,On Time
+OPS00336,2026-01-03,Technical Support,Team B,31,26,5,On Time
+OPS00337,2026-03-02,Technical Support,Team A,55,44,11,On Time
+OPS00338,2026-01-31,Operations,Team A,20,15,5,Delayed
+OPS00339,2026-02-20,Billing,Team C,49,13,36,Delayed
+OPS00340,2026-01-16,Technical Support,Team A,41,20,21,On Time
+OPS00341,2026-01-01,Customer Support,Team C,62,37,25,Delayed
+OPS00342,2026-01-15,Technical Support,Team B,52,6,46,Delayed
+OPS00343,2026-01-02,Billing,Team B,72,32,40,Delayed
+OPS00344,2026-01-07,Operations,Team C,16,4,12,On Time
+OPS00345,2026-03-29,Operations,Team C,53,0,53,Delayed
+OPS00346,2026-01-02,Operations,Team B,73,29,44,Delayed
+OPS00347,2026-01-30,Technical Support,Team A,60,53,7,On Time
+OPS00348,2026-03-14,Operations,Team A,48,7,41,On Time
+OPS00349,2026-02-01,Technical Support,Team C,45,36,9,Delayed
+OPS00350,2026-03-28,Technical Support,Team B,23,7,16,Delayed
+OPS00351,2026-01-07,Customer Support,Team B,34,2,32,On Time
+OPS00352,2026-02-12,Billing,Team C,61,13,48,Delayed
+OPS00353,2026-01-03,Customer Support,Team B,26,3,23,On Time
+OPS00354,2026-01-24,Technical Support,Team B,18,17,1,Delayed
+OPS00355,2026-01-11,Customer Support,Team B,28,24,4,Delayed
+OPS00356,2026-02-05,Technical Support,Team A,64,41,23,Delayed
+OPS00357,2026-01-27,Technical Support,Team C,34,29,5,Delayed
+OPS00358,2026-03-16,Billing,Team C,21,14,7,Delayed
+OPS00359,2026-03-18,Operations,Team B,14,3,11,Delayed
+OPS00360,2026-02-21,Billing,Team C,36,3,33,Delayed
+OPS00361,2026-02-23,Billing,Team C,21,16,5,Delayed
+OPS00362,2026-02-11,Operations,Team A,56,36,20,Delayed
+OPS00363,2026-01-25,Customer Support,Team A,55,23,32,Delayed
+OPS00364,2026-03-04,Billing,Team C,34,5,29,On Time
+OPS00365,2026-02-07,Operations,Team C,44,9,35,Delayed
+OPS00366,2026-01-04,Technical Support,Team A,12,7,5,Delayed
+OPS00367,2026-01-10,Operations,Team B,46,34,12,On Time
+OPS00368,2026-01-17,Operations,Team B,70,47,23,Delayed
+OPS00369,2026-03-29,Customer Support,Team C,56,10,46,Delayed
+OPS00370,2026-03-24,Technical Support,Team C,14,10,4,On Time
+OPS00371,2026-02-07,Customer Support,Team C,64,17,47,Delayed
+OPS00372,2026-02-24,Customer Support,Team C,19,2,17,On Time
+OPS00373,2026-03-31,Billing,Team A,63,56,7,Delayed
+OPS00374,2026-02-05,Technical Support,Team B,20,0,20,Delayed
+OPS00375,2026-02-18,Customer Support,Team A,27,25,2,On Time
+OPS00376,2026-01-20,Customer Support,Team A,74,19,55,On Time
+OPS00377,2026-01-30,Operations,Team B,23,23,0,On Time
+OPS00378,2026-01-24,Billing,Team C,33,11,22,On Time
+OPS00379,2026-02-01,Customer Support,Team B,55,41,14,On Time
+OPS00380,2026-02-10,Billing,Team A,16,10,6,Delayed
+OPS00381,2026-01-29,Customer Support,Team A,33,5,28,Delayed
+OPS00382,2026-02-23,Technical Support,Team B,11,2,9,On Time
+OPS00383,2026-02-04,Customer Support,Team B,76,9,67,On Time
+OPS00384,2026-03-25,Billing,Team B,29,9,20,On Time
+OPS00385,2026-03-23,Operations,Team A,40,3,37,Delayed
+OPS00386,2026-01-16,Operations,Team B,64,45,19,On Time
+OPS00387,2026-02-24,Technical Support,Team A,19,4,15,On Time
+OPS00388,2026-03-16,Operations,Team B,70,20,50,On Time
+OPS00389,2026-02-14,Customer Support,Team A,46,34,12,Delayed
+OPS00390,2026-03-14,Technical Support,Team C,79,45,34,On Time
+OPS00391,2026-03-26,Customer Support,Team C,24,8,16,Delayed
+OPS00392,2026-02-21,Billing,Team B,44,4,40,On Time
+OPS00393,2026-01-01,Operations,Team C,53,41,12,On Time
+OPS00394,2026-02-08,Customer Support,Team C,43,18,25,Delayed
+OPS00395,2026-03-22,Operations,Team B,74,14,60,On Time
+OPS00396,2026-01-11,Billing,Team C,39,31,8,On Time
+OPS00397,2026-03-23,Technical Support,Team C,40,28,12,On Time
+OPS00398,2026-02-04,Customer Support,Team A,61,8,53,Delayed
+OPS00399,2026-01-12,Operations,Team C,69,48,21,Delayed
+OPS00400,2026-03-03,Customer Support,Team B,12,11,1,Delayed
+OPS00401,2026-02-13,Customer Support,Team C,75,59,16,Delayed
+OPS00402,2026-03-25,Billing,Team C,53,50,3,On Time
+OPS00403,2026-03-03,Billing,Team A,15,13,2,Delayed
+OPS00404,2026-01-01,Billing,Team B,35,12,23,Delayed
+OPS00405,2026-02-12,Technical Support,Team C,14,10,4,On Time
+OPS00406,2026-01-16,Operations,Team B,45,16,29,On Time
+OPS00407,2026-01-20,Technical Support,Team B,15,0,15,On Time
+OPS00408,2026-02-22,Customer Support,Team C,79,21,58,Delayed
+OPS00409,2026-03-20,Technical Support,Team C,46,27,19,On Time
+OPS00410,2026-01-08,Customer Support,Team A,28,4,24,On Time
+OPS00411,2026-01-14,Customer Support,Team B,36,32,4,On Time
+OPS00412,2026-01-21,Operations,Team C,34,16,18,On Time
+OPS00413,2026-03-27,Customer Support,Team B,14,12,2,Delayed
+OPS00414,2026-02-07,Billing,Team C,43,27,16,On Time
+OPS00415,2026-03-11,Customer Support,Team B,78,53,25,Delayed
+OPS00416,2026-02-13,Customer Support,Team A,32,23,9,Delayed
+OPS00417,2026-03-01,Technical Support,Team A,68,60,8,On Time
+OPS00418,2026-01-25,Billing,Team C,36,36,0,On Time
+OPS00419,2026-03-09,Operations,Team B,66,56,10,On Time
+OPS00420,2026-02-09,Technical Support,Team B,33,33,0,On Time
+OPS00421,2026-02-18,Billing,Team C,63,35,28,Delayed
+OPS00422,2026-01-16,Technical Support,Team C,49,47,2,On Time
+OPS00423,2026-02-17,Technical Support,Team C,50,16,34,Delayed
+OPS00424,2026-02-27,Customer Support,Team B,31,9,22,On Time
+OPS00425,2026-03-10,Operations,Team B,64,26,38,Delayed
+OPS00426,2026-02-28,Technical Support,Team B,72,11,61,Delayed
+OPS00427,2026-01-31,Technical Support,Team A,29,21,8,On Time
+OPS00428,2026-03-27,Technical Support,Team B,76,5,71,Delayed
+OPS00429,2026-02-10,Operations,Team C,68,25,43,On Time
+OPS00430,2026-02-02,Billing,Team C,33,20,13,On Time
+OPS00431,2026-02-16,Customer Support,Team C,56,8,48,On Time
+OPS00432,2026-01-23,Technical Support,Team B,57,26,31,On Time
+OPS00433,2026-03-31,Technical Support,Team B,44,33,11,Delayed
+OPS00434,2026-03-12,Operations,Team A,52,33,19,On Time
+OPS00435,2026-02-13,Technical Support,Team A,56,34,22,Delayed
+OPS00436,2026-01-09,Customer Support,Team B,54,14,40,On Time
+OPS00437,2026-02-19,Customer Support,Team C,31,31,0,On Time
+OPS00438,2026-02-02,Operations,Team A,46,1,45,On Time
+OPS00439,2026-02-24,Billing,Team C,71,16,55,Delayed
+OPS00440,2026-01-25,Operations,Team B,16,7,9,Delayed
+OPS00441,2026-01-04,Operations,Team C,27,2,25,On Time
+OPS00442,2026-03-18,Customer Support,Team C,43,41,2,On Time
+OPS00443,2026-02-15,Billing,Team C,13,3,10,On Time
+OPS00444,2026-03-19,Customer Support,Team B,29,18,11,Delayed
+OPS00445,2026-03-01,Customer Support,Team B,15,1,14,Delayed
+OPS00446,2026-01-04,Customer Support,Team C,80,62,18,Delayed
+OPS00447,2026-02-21,Technical Support,Team B,37,8,29,Delayed
+OPS00448,2026-01-25,Billing,Team C,78,73,5,Delayed
+OPS00449,2026-01-05,Technical Support,Team A,38,36,2,On Time
+OPS00450,2026-03-19,Technical Support,Team C,18,11,7,On Time
+OPS00451,2026-03-12,Customer Support,Team C,17,9,8,On Time
+OPS00452,2026-03-06,Customer Support,Team A,51,24,27,On Time
+OPS00453,2026-02-07,Operations,Team B,13,0,13,On Time
+OPS00454,2026-02-03,Billing,Team B,43,28,15,On Time
+OPS00455,2026-01-31,Billing,Team B,15,7,8,Delayed
+OPS00456,2026-02-07,Billing,Team C,65,7,58,On Time
+OPS00457,2026-01-04,Customer Support,Team C,35,0,35,On Time
+OPS00458,2026-03-19,Technical Support,Team C,56,11,45,Delayed
+OPS00459,2026-01-26,Operations,Team A,25,19,6,Delayed
+OPS00460,2026-03-14,Operations,Team B,54,11,43,Delayed
+OPS00461,2026-02-06,Technical Support,Team B,79,40,39,Delayed
+OPS00462,2026-03-30,Billing,Team C,35,10,25,Delayed
+OPS00463,2026-03-16,Customer Support,Team C,47,42,5,Delayed
+OPS00464,2026-02-11,Billing,Team A,57,15,42,On Time
+OPS00465,2026-02-12,Billing,Team B,54,29,25,Delayed
+OPS00466,2026-02-04,Billing,Team B,69,27,42,On Time
+OPS00467,2026-02-20,Customer Support,Team B,71,12,59,On Time
+OPS00468,2026-01-02,Technical Support,Team C,34,21,13,Delayed
+OPS00469,2026-03-02,Customer Support,Team B,58,4,54,On Time
+OPS00470,2026-03-28,Technical Support,Team B,26,22,4,On Time
+OPS00471,2026-02-04,Customer Support,Team B,54,22,32,Delayed
+OPS00472,2026-01-03,Billing,Team B,43,17,26,Delayed
+OPS00473,2026-02-13,Operations,Team C,62,52,10,Delayed
+OPS00474,2026-01-08,Billing,Team B,50,44,6,Delayed
+OPS00475,2026-02-11,Operations,Team B,77,22,55,On Time
+OPS00476,2026-01-25,Operations,Team A,21,9,12,On Time
+OPS00477,2026-01-15,Billing,Team C,13,6,7,Delayed
+OPS00478,2026-02-03,Customer Support,Team C,63,50,13,Delayed
+OPS00479,2026-02-08,Operations,Team C,54,40,14,On Time
+OPS00480,2026-03-28,Billing,Team C,19,10,9,Delayed
+OPS00481,2026-01-26,Operations,Team A,78,26,52,On Time
+OPS00482,2026-01-10,Technical Support,Team B,78,52,26,Delayed
+OPS00483,2026-03-13,Billing,Team C,70,50,20,Delayed
+OPS00484,2026-01-01,Billing,Team A,73,23,50,On Time
+OPS00485,2026-01-30,Customer Support,Team C,62,10,52,Delayed
+OPS00486,2026-01-12,Operations,Team A,22,0,22,On Time
+OPS00487,2026-01-11,Operations,Team A,75,25,50,Delayed
+OPS00488,2026-01-05,Operations,Team A,65,52,13,Delayed
+OPS00489,2026-01-16,Technical Support,Team C,44,9,35,On Time
+OPS00490,2026-03-28,Customer Support,Team B,26,13,13,Delayed
+OPS00491,2026-01-14,Operations,Team A,44,39,5,On Time
+OPS00492,2026-02-12,Customer Support,Team C,24,23,1,On Time
+OPS00493,2026-01-08,Operations,Team B,77,60,17,On Time
+OPS00494,2026-03-09,Operations,Team C,80,29,51,Delayed
+OPS00495,2026-03-02,Technical Support,Team A,79,75,4,Delayed
+OPS00496,2026-03-21,Customer Support,Team B,42,11,31,On Time
+OPS00497,2026-03-20,Billing,Team A,50,24,26,On Time
+OPS00498,2026-03-25,Customer Support,Team C,66,2,64,On Time
+OPS00499,2026-03-06,Operations,Team C,32,17,15,On Time
+OPS00500,2026-01-27,Billing,Team C,30,7,23,On Time
+OPS00501,2026-03-23,Operations,Team C,31,31,0,On Time
+OPS00502,2026-03-06,Operations,Team B,69,69,0,Delayed
+OPS00503,2026-03-19,Customer Support,Team A,72,10,62,On Time
+OPS00504,2026-02-24,Billing,Team A,53,41,12,On Time
+OPS00505,2026-01-12,Customer Support,Team C,64,63,1,Delayed
+OPS00506,2026-03-28,Customer Support,Team A,10,8,2,Delayed
+OPS00507,2026-02-08,Technical Support,Team C,37,7,30,Delayed
+OPS00508,2026-01-29,Billing,Team C,63,18,45,On Time
+OPS00509,2026-01-23,Technical Support,Team B,31,20,11,Delayed
+OPS00510,2026-02-19,Operations,Team C,56,13,43,On Time
+OPS00511,2026-01-14,Billing,Team C,33,14,19,On Time
+OPS00512,2026-02-21,Billing,Team C,15,7,8,Delayed
+OPS00513,2026-01-15,Operations,Team B,59,21,38,On Time
+OPS00514,2026-01-03,Billing,Team C,14,11,3,On Time
+OPS00515,2026-01-13,Billing,Team C,80,35,45,Delayed
+OPS00516,2026-03-22,Technical Support,Team A,18,1,17,Delayed
+OPS00517,2026-03-02,Technical Support,Team B,31,24,7,Delayed
+OPS00518,2026-03-14,Customer Support,Team C,61,5,56,On Time
+OPS00519,2026-02-28,Technical Support,Team B,24,13,11,Delayed
+OPS00520,2026-01-02,Billing,Team B,79,18,61,Delayed
+OPS00521,2026-03-10,Technical Support,Team A,58,23,35,Delayed
+OPS00522,2026-01-23,Billing,Team A,76,16,60,On Time
+OPS00523,2026-03-10,Operations,Team C,65,58,7,On Time
+OPS00524,2026-02-02,Customer Support,Team C,57,38,19,On Time
+OPS00525,2026-01-18,Operations,Team A,47,21,26,Delayed
+OPS00526,2026-03-30,Customer Support,Team B,25,13,12,On Time
+OPS00527,2026-03-12,Billing,Team C,73,29,44,Delayed
+OPS00528,2026-01-24,Customer Support,Team A,33,12,21,Delayed
+OPS00529,2026-01-15,Operations,Team A,11,9,2,Delayed
+OPS00530,2026-03-31,Billing,Team A,61,17,44,Delayed
+OPS00531,2026-01-13,Billing,Team C,21,5,16,Delayed
+OPS00532,2026-02-08,Customer Support,Team B,75,32,43,On Time
+OPS00533,2026-01-19,Technical Support,Team B,14,4,10,Delayed
+OPS00534,2026-01-30,Operations,Team B,58,54,4,On Time
+OPS00535,2026-01-15,Operations,Team A,44,36,8,Delayed
+OPS00536,2026-01-06,Operations,Team A,15,5,10,Delayed
+OPS00537,2026-03-27,Customer Support,Team B,69,52,17,Delayed
+OPS00538,2026-03-10,Billing,Team A,22,14,8,On Time
+OPS00539,2026-01-25,Billing,Team B,49,29,20,Delayed
+OPS00540,2026-02-25,Customer Support,Team C,22,18,4,On Time
+OPS00541,2026-03-13,Technical Support,Team B,55,21,34,On Time
+OPS00542,2026-03-15,Billing,Team A,17,7,10,Delayed
+OPS00543,2026-01-10,Operations,Team B,22,19,3,Delayed
+OPS00544,2026-01-03,Customer Support,Team B,13,6,7,On Time
+OPS00545,2026-01-05,Technical Support,Team C,18,15,3,Delayed
+OPS00546,2026-02-06,Customer Support,Team B,62,12,50,On Time
+OPS00547,2026-03-17,Operations,Team A,47,21,26,On Time
+OPS00548,2026-03-25,Billing,Team A,48,38,10,Delayed
+OPS00549,2026-03-19,Technical Support,Team B,45,20,25,Delayed
+OPS00550,2026-01-13,Technical Support,Team B,36,8,28,On Time
+OPS00551,2026-01-07,Technical Support,Team C,48,32,16,On Time
+OPS00552,2026-01-13,Operations,Team A,39,1,38,Delayed
+OPS00553,2026-03-11,Customer Support,Team C,58,34,24,Delayed
+OPS00554,2026-02-24,Technical Support,Team C,22,16,6,On Time
+OPS00555,2026-01-13,Operations,Team B,79,70,9,On Time
+OPS00556,2026-03-22,Technical Support,Team C,73,14,59,Delayed
+OPS00557,2026-02-20,Customer Support,Team C,45,38,7,Delayed
+OPS00558,2026-01-03,Customer Support,Team C,75,53,22,On Time
+OPS00559,2026-03-30,Technical Support,Team A,53,14,39,Delayed
+OPS00560,2026-01-09,Technical Support,Team B,39,18,21,Delayed
+OPS00561,2026-01-20,Operations,Team A,66,26,40,Delayed
+OPS00562,2026-02-06,Billing,Team B,32,5,27,On Time
+OPS00563,2026-01-25,Technical Support,Team B,47,30,17,Delayed
+OPS00564,2026-03-14,Technical Support,Team C,13,12,1,On Time
+OPS00565,2026-01-20,Customer Support,Team A,35,19,16,Delayed
+OPS00566,2026-02-20,Customer Support,Team B,27,13,14,On Time
+OPS00567,2026-03-23,Billing,Team C,11,2,9,Delayed
+OPS00568,2026-03-10,Billing,Team C,64,57,7,Delayed
+OPS00569,2026-02-04,Technical Support,Team C,11,9,2,On Time
+OPS00570,2026-01-06,Billing,Team B,30,14,16,On Time
+OPS00571,2026-02-28,Technical Support,Team C,70,57,13,Delayed
+OPS00572,2026-03-20,Operations,Team C,76,35,41,On Time
+OPS00573,2026-03-22,Customer Support,Team C,49,28,21,On Time
+OPS00574,2026-01-14,Operations,Team B,24,7,17,On Time
+OPS00575,2026-01-03,Operations,Team B,37,16,21,On Time
+OPS00576,2026-03-16,Billing,Team B,38,15,23,On Time
+OPS00577,2026-01-21,Technical Support,Team B,33,14,19,On Time
+OPS00578,2026-02-16,Billing,Team A,25,11,14,On Time
+OPS00579,2026-03-17,Operations,Team B,68,23,45,Delayed
+OPS00580,2026-01-26,Billing,Team C,40,11,29,On Time
+OPS00581,2026-01-18,Operations,Team B,80,48,32,On Time
+OPS00582,2026-02-01,Customer Support,Team A,18,8,10,Delayed
+OPS00583,2026-02-24,Billing,Team B,78,36,42,Delayed
+OPS00584,2026-02-19,Customer Support,Team B,70,4,66,Delayed
+OPS00585,2026-02-11,Technical Support,Team A,59,26,33,Delayed
+OPS00586,2026-03-08,Customer Support,Team C,26,15,11,Delayed
+OPS00587,2026-01-02,Operations,Team B,45,29,16,On Time
+OPS00588,2026-01-05,Billing,Team C,17,5,12,Delayed
+OPS00589,2026-02-28,Customer Support,Team A,44,40,4,Delayed
+OPS00590,2026-03-14,Technical Support,Team A,22,7,15,On Time
+OPS00591,2026-03-14,Operations,Team B,36,10,26,Delayed
+OPS00592,2026-02-19,Operations,Team A,36,34,2,Delayed
+OPS00593,2026-01-27,Operations,Team C,56,10,46,On Time
+OPS00594,2026-03-27,Operations,Team B,50,13,37,On Time
+OPS00595,2026-01-10,Customer Support,Team C,46,13,33,On Time
+OPS00596,2026-02-26,Technical Support,Team B,21,0,21,On Time
+OPS00597,2026-03-15,Customer Support,Team C,77,16,61,Delayed
+OPS00598,2026-02-16,Operations,Team C,41,18,23,On Time
+OPS00599,2026-01-20,Operations,Team C,24,1,23,Delayed
+OPS00600,2026-03-20,Technical Support,Team A,29,7,22,On Time
+OPS00601,2026-01-19,Technical Support,Team B,45,16,29,Delayed
+OPS00602,2026-01-26,Billing,Team A,67,56,11,On Time
+OPS00603,2026-03-15,Customer Support,Team A,16,0,16,Delayed
+OPS00604,2026-01-27,Technical Support,Team A,59,35,24,On Time
+OPS00605,2026-03-31,Customer Support,Team A,60,41,19,On Time
+OPS00606,2026-03-28,Technical Support,Team B,40,24,16,On Time
+OPS00607,2026-01-20,Technical Support,Team C,57,10,47,Delayed
+OPS00608,2026-02-16,Operations,Team A,45,32,13,On Time
+OPS00609,2026-02-23,Billing,Team C,20,4,16,Delayed
+OPS00610,2026-02-12,Billing,Team C,15,5,10,On Time
+OPS00611,2026-01-04,Technical Support,Team B,35,3,32,Delayed
+OPS00612,2026-01-10,Customer Support,Team B,41,10,31,On Time
+OPS00613,2026-01-31,Technical Support,Team C,66,24,42,Delayed
+OPS00614,2026-03-28,Billing,Team B,51,14,37,On Time
+OPS00615,2026-01-28,Technical Support,Team B,28,23,5,Delayed
+OPS00616,2026-02-06,Billing,Team C,13,11,2,On Time
+OPS00617,2026-02-23,Billing,Team B,23,7,16,On Time
+OPS00618,2026-01-12,Operations,Team B,72,5,67,Delayed
+OPS00619,2026-02-06,Operations,Team C,16,2,14,On Time
+OPS00620,2026-03-12,Technical Support,Team A,12,3,9,Delayed
+OPS00621,2026-03-29,Operations,Team B,29,5,24,Delayed
+OPS00622,2026-02-14,Customer Support,Team C,37,13,24,On Time
+OPS00623,2026-02-26,Technical Support,Team C,20,15,5,On Time
+OPS00624,2026-02-19,Billing,Team A,15,9,6,On Time
+OPS00625,2026-01-05,Operations,Team C,62,56,6,On Time
+OPS00626,2026-03-25,Customer Support,Team C,42,2,40,Delayed
+OPS00627,2026-03-03,Operations,Team C,13,7,6,Delayed
+OPS00628,2026-03-10,Billing,Team A,41,10,31,Delayed
+OPS00629,2026-02-02,Customer Support,Team C,74,31,43,On Time
+OPS00630,2026-02-14,Operations,Team C,19,18,1,On Time
+OPS00631,2026-01-11,Technical Support,Team B,31,18,13,On Time
+OPS00632,2026-02-23,Customer Support,Team A,56,52,4,Delayed
+OPS00633,2026-02-19,Operations,Team C,76,1,75,Delayed
+OPS00634,2026-03-22,Billing,Team C,12,4,8,Delayed
+OPS00635,2026-03-25,Technical Support,Team C,62,18,44,On Time
+OPS00636,2026-01-21,Customer Support,Team A,12,3,9,Delayed
+OPS00637,2026-01-20,Operations,Team A,70,17,53,Delayed
+OPS00638,2026-02-04,Technical Support,Team C,36,18,18,Delayed
+OPS00639,2026-03-30,Customer Support,Team B,47,7,40,Delayed
+OPS00640,2026-03-12,Operations,Team B,40,12,28,On Time
+OPS00641,2026-03-07,Technical Support,Team B,53,34,19,Delayed
+OPS00642,2026-03-30,Billing,Team B,21,13,8,On Time
+OPS00643,2026-02-22,Billing,Team B,54,30,24,On Time
+OPS00644,2026-01-25,Technical Support,Team C,20,3,17,Delayed
+OPS00645,2026-03-28,Billing,Team A,80,53,27,On Time
+OPS00646,2026-01-21,Billing,Team B,70,36,34,On Time
+OPS00647,2026-03-14,Operations,Team C,23,9,14,Delayed
+OPS00648,2026-01-01,Technical Support,Team B,32,12,20,Delayed
+OPS00649,2026-03-31,Customer Support,Team A,33,15,18,Delayed
+OPS00650,2026-01-31,Customer Support,Team B,29,14,15,On Time
+OPS00651,2026-03-15,Operations,Team A,35,17,18,On Time
+OPS00652,2026-03-10,Customer Support,Team B,21,9,12,Delayed
+OPS00653,2026-02-23,Billing,Team B,20,6,14,On Time
+OPS00654,2026-02-07,Operations,Team C,26,22,4,Delayed
+OPS00655,2026-02-05,Customer Support,Team A,51,2,49,Delayed
+OPS00656,2026-02-02,Operations,Team B,73,20,53,On Time
+OPS00657,2026-01-17,Operations,Team A,55,36,19,On Time
+OPS00658,2026-03-17,Operations,Team C,63,56,7,Delayed
+OPS00659,2026-03-22,Operations,Team B,14,4,10,On Time
+OPS00660,2026-01-19,Customer Support,Team C,41,0,41,Delayed
+OPS00661,2026-03-05,Customer Support,Team B,38,15,23,Delayed
+OPS00662,2026-01-07,Operations,Team B,35,10,25,Delayed
+OPS00663,2026-01-12,Operations,Team A,60,18,42,Delayed
+OPS00664,2026-03-16,Technical Support,Team B,10,6,4,Delayed
+OPS00665,2026-03-10,Technical Support,Team B,65,61,4,Delayed
+OPS00666,2026-01-11,Billing,Team C,23,11,12,On Time
+OPS00667,2026-02-07,Billing,Team C,61,7,54,On Time
+OPS00668,2026-01-11,Operations,Team C,60,53,7,Delayed
+OPS00669,2026-03-23,Operations,Team C,51,9,42,On Time
+OPS00670,2026-03-06,Operations,Team C,68,62,6,Delayed
+OPS00671,2026-02-05,Technical Support,Team C,17,5,12,Delayed
+OPS00672,2026-03-27,Customer Support,Team C,20,3,17,Delayed
+OPS00673,2026-01-07,Operations,Team C,77,2,75,On Time
+OPS00674,2026-03-20,Technical Support,Team B,70,32,38,Delayed
+OPS00675,2026-01-02,Customer Support,Team A,24,4,20,Delayed
+OPS00676,2026-03-20,Technical Support,Team B,33,23,10,Delayed
+OPS00677,2026-01-24,Operations,Team A,13,3,10,On Time
+OPS00678,2026-01-17,Technical Support,Team C,12,4,8,Delayed
+OPS00679,2026-03-20,Technical Support,Team C,17,1,16,On Time
+OPS00680,2026-02-18,Customer Support,Team A,54,49,5,Delayed
+OPS00681,2026-02-20,Customer Support,Team B,45,16,29,Delayed
+OPS00682,2026-02-26,Operations,Team A,21,1,20,On Time
+OPS00683,2026-01-06,Customer Support,Team B,61,11,50,Delayed
+OPS00684,2026-01-09,Technical Support,Team C,62,34,28,On Time
+OPS00685,2026-03-31,Technical Support,Team C,18,13,5,On Time
+OPS00686,2026-01-19,Customer Support,Team B,46,4,42,Delayed
+OPS00687,2026-03-20,Billing,Team B,21,13,8,Delayed
+OPS00688,2026-01-26,Operations,Team C,51,42,9,On Time
+OPS00689,2026-02-13,Billing,Team C,76,31,45,Delayed
+OPS00690,2026-01-19,Customer Support,Team B,64,8,56,Delayed
+OPS00691,2026-02-14,Technical Support,Team B,58,34,24,On Time
+OPS00692,2026-01-28,Billing,Team C,32,0,32,Delayed
+OPS00693,2026-02-26,Technical Support,Team A,16,6,10,On Time
+OPS00694,2026-03-14,Operations,Team B,69,61,8,Delayed
+OPS00695,2026-02-10,Customer Support,Team B,65,29,36,Delayed
+OPS00696,2026-03-06,Technical Support,Team B,54,5,49,Delayed
+OPS00697,2026-02-11,Operations,Team A,36,12,24,Delayed
+OPS00698,2026-02-07,Operations,Team C,49,15,34,Delayed
+OPS00699,2026-01-31,Customer Support,Team B,59,26,33,On Time
+OPS00700,2026-02-22,Customer Support,Team B,27,21,6,On Time
+OPS00701,2026-03-22,Customer Support,Team C,36,31,5,On Time
+OPS00702,2026-03-07,Technical Support,Team C,10,0,10,On Time
+OPS00703,2026-03-18,Customer Support,Team B,19,2,17,Delayed
+OPS00704,2026-03-28,Operations,Team A,44,13,31,Delayed
+OPS00705,2026-03-04,Technical Support,Team A,54,30,24,Delayed
+OPS00706,2026-03-22,Customer Support,Team C,21,12,9,Delayed
+OPS00707,2026-02-13,Billing,Team B,29,8,21,On Time
+OPS00708,2026-02-26,Billing,Team A,16,9,7,Delayed
+OPS00709,2026-01-01,Operations,Team B,53,4,49,On Time
+OPS00710,2026-03-31,Operations,Team B,36,27,9,On Time
+OPS00711,2026-01-20,Billing,Team A,18,18,0,On Time
+OPS00712,2026-01-17,Customer Support,Team A,66,63,3,Delayed
+OPS00713,2026-01-07,Billing,Team C,53,26,27,On Time
+OPS00714,2026-01-23,Operations,Team C,24,3,21,On Time
+OPS00715,2026-02-07,Customer Support,Team C,16,13,3,On Time
+OPS00716,2026-01-17,Technical Support,Team C,74,4,70,Delayed
+OPS00717,2026-01-24,Customer Support,Team A,12,11,1,On Time
+OPS00718,2026-03-20,Technical Support,Team C,73,38,35,Delayed
+OPS00719,2026-02-22,Technical Support,Team A,42,7,35,Delayed
+OPS00720,2026-01-01,Billing,Team B,67,5,62,Delayed
+OPS00721,2026-03-05,Operations,Team A,78,75,3,On Time
+OPS00722,2026-01-22,Billing,Team A,28,26,2,Delayed
+OPS00723,2026-02-09,Operations,Team A,25,8,17,Delayed
+OPS00724,2026-03-28,Technical Support,Team C,56,37,19,Delayed
+OPS00725,2026-01-04,Operations,Team A,18,7,11,On Time
+OPS00726,2026-01-08,Customer Support,Team A,17,15,2,Delayed
+OPS00727,2026-03-27,Operations,Team A,33,6,27,Delayed
+OPS00728,2026-01-01,Operations,Team A,78,54,24,On Time
+OPS00729,2026-02-20,Technical Support,Team A,37,10,27,On Time
+OPS00730,2026-03-04,Billing,Team B,77,35,42,Delayed
+OPS00731,2026-01-16,Operations,Team B,32,10,22,On Time
+OPS00732,2026-02-13,Operations,Team A,62,58,4,Delayed
+OPS00733,2026-03-16,Customer Support,Team C,59,29,30,On Time
+OPS00734,2026-01-25,Billing,Team B,80,69,11,On Time
+OPS00735,2026-01-28,Billing,Team A,59,3,56,On Time
+OPS00736,2026-01-05,Technical Support,Team A,73,0,73,Delayed
+OPS00737,2026-02-04,Operations,Team A,54,21,33,Delayed
+OPS00738,2026-02-13,Technical Support,Team A,56,13,43,Delayed
+OPS00739,2026-02-12,Technical Support,Team C,28,5,23,Delayed
+OPS00740,2026-02-12,Billing,Team C,59,26,33,On Time
+OPS00741,2026-02-10,Technical Support,Team B,28,5,23,Delayed
+OPS00742,2026-02-08,Operations,Team B,31,11,20,On Time
+OPS00743,2026-02-08,Operations,Team B,10,9,1,Delayed
+OPS00744,2026-03-13,Customer Support,Team A,42,28,14,On Time
+OPS00745,2026-01-11,Technical Support,Team A,27,1,26,On Time
+OPS00746,2026-03-01,Customer Support,Team B,31,25,6,On Time
+OPS00747,2026-03-29,Operations,Team A,11,7,4,On Time
+OPS00748,2026-01-21,Operations,Team A,37,17,20,Delayed
+OPS00749,2026-01-05,Customer Support,Team B,10,6,4,On Time
+OPS00750,2026-01-23,Billing,Team C,61,41,20,Delayed
+OPS00751,2026-02-13,Technical Support,Team C,53,45,8,Delayed
+OPS00752,2026-03-07,Technical Support,Team C,60,37,23,Delayed
+OPS00753,2026-03-06,Technical Support,Team C,54,7,47,On Time
+OPS00754,2026-01-08,Technical Support,Team B,38,37,1,Delayed
+OPS00755,2026-01-18,Operations,Team B,14,12,2,Delayed
+OPS00756,2026-03-05,Operations,Team B,32,0,32,On Time
+OPS00757,2026-03-04,Customer Support,Team A,52,16,36,Delayed
+OPS00758,2026-03-13,Technical Support,Team C,17,16,1,Delayed
+OPS00759,2026-02-26,Customer Support,Team B,45,26,19,On Time
+OPS00760,2026-03-13,Operations,Team B,76,75,1,Delayed
+OPS00761,2026-01-05,Customer Support,Team A,73,63,10,Delayed
+OPS00762,2026-01-10,Customer Support,Team B,70,51,19,On Time
+OPS00763,2026-02-05,Billing,Team C,77,30,47,Delayed
+OPS00764,2026-01-18,Customer Support,Team A,31,15,16,On Time
+OPS00765,2026-01-11,Billing,Team C,10,9,1,On Time
+OPS00766,2026-03-26,Operations,Team B,31,30,1,Delayed
+OPS00767,2026-02-17,Billing,Team B,72,21,51,On Time
+OPS00768,2026-03-09,Billing,Team C,14,8,6,On Time
+OPS00769,2026-02-01,Technical Support,Team C,50,38,12,Delayed
+OPS00770,2026-03-13,Customer Support,Team B,65,62,3,Delayed
+OPS00771,2026-01-18,Billing,Team C,60,36,24,On Time
+OPS00772,2026-03-05,Customer Support,Team C,49,15,34,On Time
+OPS00773,2026-02-04,Operations,Team B,17,13,4,On Time
+OPS00774,2026-02-27,Billing,Team C,36,19,17,Delayed
+OPS00775,2026-02-01,Billing,Team B,64,7,57,Delayed
+OPS00776,2026-01-22,Technical Support,Team B,41,40,1,Delayed
+OPS00777,2026-01-19,Technical Support,Team B,38,15,23,Delayed
+OPS00778,2026-01-01,Billing,Team B,74,73,1,Delayed
+OPS00779,2026-03-27,Technical Support,Team B,28,18,10,Delayed
+OPS00780,2026-03-25,Billing,Team B,50,31,19,Delayed
+OPS00781,2026-01-21,Technical Support,Team C,33,7,26,Delayed
+OPS00782,2026-03-15,Operations,Team C,73,20,53,On Time
+OPS00783,2026-03-09,Billing,Team C,47,10,37,Delayed
+OPS00784,2026-03-21,Technical Support,Team C,69,69,0,On Time
+OPS00785,2026-01-31,Customer Support,Team B,42,13,29,On Time
+OPS00786,2026-02-15,Technical Support,Team C,40,2,38,On Time
+OPS00787,2026-01-08,Operations,Team C,18,12,6,Delayed
+OPS00788,2026-01-19,Customer Support,Team B,77,8,69,On Time
+OPS00789,2026-02-02,Customer Support,Team B,75,20,55,Delayed
+OPS00790,2026-03-22,Billing,Team C,79,72,7,Delayed
+OPS00791,2026-01-26,Billing,Team B,28,7,21,Delayed
+OPS00792,2026-02-13,Technical Support,Team C,34,10,24,On Time
+OPS00793,2026-01-31,Customer Support,Team B,48,17,31,Delayed
+OPS00794,2026-02-17,Billing,Team B,36,11,25,Delayed
+OPS00795,2026-01-03,Billing,Team A,50,29,21,On Time
+OPS00796,2026-01-25,Billing,Team C,33,30,3,Delayed
+OPS00797,2026-03-31,Billing,Team B,12,4,8,Delayed
+OPS00798,2026-01-23,Billing,Team B,37,31,6,Delayed
+OPS00799,2026-03-04,Customer Support,Team C,62,19,43,On Time
+OPS00800,2026-03-31,Operations,Team A,72,30,42,On Time
+OPS00801,2026-03-26,Technical Support,Team C,12,11,1,Delayed
+OPS00802,2026-02-19,Billing,Team B,22,6,16,On Time
+OPS00803,2026-02-22,Customer Support,Team A,23,11,12,On Time
+OPS00804,2026-01-14,Operations,Team A,11,7,4,On Time
+OPS00805,2026-01-11,Customer Support,Team B,22,2,20,Delayed
+OPS00806,2026-03-23,Operations,Team B,61,59,2,Delayed
+OPS00807,2026-03-20,Customer Support,Team A,59,43,16,On Time
+OPS00808,2026-02-04,Billing,Team C,40,26,14,Delayed
+OPS00809,2026-02-09,Billing,Team B,70,61,9,Delayed
+OPS00810,2026-01-21,Technical Support,Team C,53,19,34,Delayed
+OPS00811,2026-03-12,Customer Support,Team C,45,25,20,Delayed
+OPS00812,2026-03-31,Operations,Team B,79,67,12,Delayed
+OPS00813,2026-03-20,Customer Support,Team A,49,7,42,Delayed
+OPS00814,2026-03-05,Technical Support,Team B,41,37,4,On Time
+OPS00815,2026-03-27,Technical Support,Team C,68,12,56,On Time
+OPS00816,2026-01-05,Billing,Team B,71,17,54,Delayed
+OPS00817,2026-03-16,Billing,Team C,58,57,1,On Time
+OPS00818,2026-03-10,Operations,Team C,33,20,13,Delayed
+OPS00819,2026-03-26,Billing,Team C,13,13,0,On Time
+OPS00820,2026-01-03,Technical Support,Team A,80,32,48,On Time
+OPS00821,2026-03-06,Customer Support,Team B,34,3,31,On Time
+OPS00822,2026-03-17,Customer Support,Team B,76,36,40,Delayed
+OPS00823,2026-02-23,Technical Support,Team A,28,19,9,On Time
+OPS00824,2026-01-17,Customer Support,Team C,78,53,25,Delayed
+OPS00825,2026-03-13,Operations,Team C,55,32,23,Delayed
+OPS00826,2026-01-01,Billing,Team A,28,28,0,Delayed
+OPS00827,2026-02-06,Technical Support,Team B,63,29,34,On Time
+OPS00828,2026-02-20,Operations,Team A,30,30,0,Delayed
+OPS00829,2026-03-01,Technical Support,Team B,18,18,0,On Time
+OPS00830,2026-02-23,Billing,Team A,51,13,38,Delayed
+OPS00831,2026-02-02,Customer Support,Team C,19,17,2,On Time
+OPS00832,2026-02-09,Operations,Team C,54,32,22,Delayed
+OPS00833,2026-03-11,Billing,Team C,70,25,45,Delayed
+OPS00834,2026-03-23,Operations,Team B,50,45,5,Delayed
+OPS00835,2026-01-24,Operations,Team B,35,22,13,Delayed
+OPS00836,2026-03-06,Billing,Team C,29,23,6,Delayed
+OPS00837,2026-02-13,Technical Support,Team B,55,33,22,Delayed
+OPS00838,2026-02-09,Operations,Team A,55,8,47,On Time
+OPS00839,2026-01-06,Operations,Team A,38,2,36,On Time
+OPS00840,2026-01-16,Technical Support,Team B,22,2,20,Delayed
+OPS00841,2026-02-03,Billing,Team A,70,14,56,Delayed
+OPS00842,2026-02-24,Customer Support,Team B,14,3,11,On Time
+OPS00843,2026-03-02,Customer Support,Team B,50,12,38,On Time
+OPS00844,2026-02-19,Operations,Team B,55,3,52,On Time
+OPS00845,2026-01-10,Customer Support,Team A,41,6,35,On Time
+OPS00846,2026-03-06,Billing,Team B,76,32,44,On Time
+OPS00847,2026-02-06,Customer Support,Team C,40,33,7,On Time
+OPS00848,2026-03-14,Customer Support,Team B,26,13,13,Delayed
+OPS00849,2026-01-29,Customer Support,Team A,62,44,18,On Time
+OPS00850,2026-02-21,Operations,Team B,25,14,11,Delayed
+OPS00851,2026-01-20,Technical Support,Team C,32,0,32,Delayed
+OPS00852,2026-03-11,Customer Support,Team B,56,21,35,Delayed
+OPS00853,2026-01-01,Customer Support,Team A,34,20,14,Delayed
+OPS00854,2026-01-10,Technical Support,Team A,51,29,22,Delayed
+OPS00855,2026-03-16,Operations,Team C,62,2,60,Delayed
+OPS00856,2026-02-25,Technical Support,Team B,29,11,18,Delayed
+OPS00857,2026-01-25,Billing,Team C,79,2,77,Delayed
+OPS00858,2026-01-26,Technical Support,Team C,36,29,7,On Time
+OPS00859,2026-01-18,Technical Support,Team C,38,27,11,Delayed
+OPS00860,2026-01-23,Customer Support,Team A,18,0,18,On Time
+OPS00861,2026-02-13,Operations,Team C,11,10,1,On Time
+OPS00862,2026-03-29,Customer Support,Team A,11,10,1,Delayed
+OPS00863,2026-02-03,Technical Support,Team B,14,3,11,Delayed
+OPS00864,2026-03-18,Technical Support,Team C,32,0,32,On Time
+OPS00865,2026-03-03,Technical Support,Team A,57,44,13,On Time
+OPS00866,2026-03-27,Technical Support,Team C,49,25,24,On Time
+OPS00867,2026-01-20,Billing,Team A,67,36,31,On Time
+OPS00868,2026-02-19,Billing,Team A,22,16,6,On Time
+OPS00869,2026-03-17,Billing,Team B,40,16,24,On Time
+OPS00870,2026-02-14,Operations,Team B,70,28,42,On Time
+OPS00871,2026-01-09,Billing,Team B,35,19,16,On Time
+OPS00872,2026-03-17,Customer Support,Team C,27,24,3,On Time
+OPS00873,2026-01-19,Customer Support,Team B,26,2,24,Delayed
+OPS00874,2026-03-29,Billing,Team A,79,52,27,Delayed
+OPS00875,2026-01-30,Technical Support,Team B,15,6,9,On Time
+OPS00876,2026-01-13,Technical Support,Team C,55,52,3,Delayed
+OPS00877,2026-03-13,Customer Support,Team A,29,2,27,Delayed
+OPS00878,2026-02-27,Technical Support,Team A,76,65,11,Delayed
+OPS00879,2026-01-28,Customer Support,Team A,52,22,30,On Time
+OPS00880,2026-01-20,Technical Support,Team A,49,9,40,On Time
+OPS00881,2026-02-16,Customer Support,Team A,49,28,21,On Time
+OPS00882,2026-02-23,Billing,Team C,25,4,21,Delayed
+OPS00883,2026-02-16,Billing,Team B,67,39,28,On Time
+OPS00884,2026-03-21,Customer Support,Team A,65,41,24,On Time
+OPS00885,2026-03-12,Customer Support,Team A,60,19,41,Delayed
+OPS00886,2026-02-25,Billing,Team A,71,3,68,On Time
+OPS00887,2026-03-22,Technical Support,Team C,68,10,58,On Time
+OPS00888,2026-03-20,Operations,Team C,48,21,27,On Time
+OPS00889,2026-03-16,Operations,Team C,63,51,12,On Time
+OPS00890,2026-01-30,Technical Support,Team C,72,1,71,On Time
+OPS00891,2026-01-31,Billing,Team C,40,40,0,On Time
+OPS00892,2026-03-14,Operations,Team B,63,44,19,Delayed
+OPS00893,2026-01-17,Operations,Team B,16,4,12,Delayed
+OPS00894,2026-01-26,Customer Support,Team A,32,8,24,On Time
+OPS00895,2026-03-12,Operations,Team B,16,11,5,Delayed
+OPS00896,2026-03-14,Technical Support,Team A,58,1,57,Delayed
+OPS00897,2026-01-02,Customer Support,Team A,60,40,20,On Time
+OPS00898,2026-03-10,Billing,Team A,26,26,0,On Time
+OPS00899,2026-01-14,Billing,Team B,63,15,48,On Time
+OPS00900,2026-02-05,Billing,Team C,13,2,11,Delayed
+OPS00901,2026-03-24,Customer Support,Team C,44,14,30,Delayed
+OPS00902,2026-02-16,Customer Support,Team C,67,27,40,On Time
+OPS00903,2026-03-08,Billing,Team B,28,9,19,On Time
+OPS00904,2026-03-16,Billing,Team C,13,9,4,Delayed
+OPS00905,2026-03-18,Operations,Team B,26,0,26,On Time
+OPS00906,2026-03-09,Customer Support,Team A,43,5,38,On Time
+OPS00907,2026-01-26,Operations,Team A,63,20,43,Delayed
+OPS00908,2026-03-13,Operations,Team A,21,10,11,On Time
+OPS00909,2026-03-15,Customer Support,Team B,64,21,43,On Time
+OPS00910,2026-01-08,Operations,Team B,26,6,20,On Time
+OPS00911,2026-02-02,Billing,Team B,31,11,20,Delayed
+OPS00912,2026-01-17,Billing,Team C,15,12,3,Delayed
+OPS00913,2026-02-28,Billing,Team B,60,31,29,On Time
+OPS00914,2026-03-24,Customer Support,Team B,43,36,7,Delayed
+OPS00915,2026-03-30,Billing,Team C,25,21,4,On Time
+OPS00916,2026-01-06,Billing,Team B,14,5,9,On Time
+OPS00917,2026-01-04,Billing,Team C,58,37,21,On Time
+OPS00918,2026-01-06,Operations,Team C,27,26,1,On Time
+OPS00919,2026-01-28,Customer Support,Team A,54,43,11,Delayed
+OPS00920,2026-02-02,Operations,Team C,10,10,0,Delayed
+OPS00921,2026-02-07,Operations,Team A,37,3,34,On Time
+OPS00922,2026-03-13,Customer Support,Team C,60,12,48,Delayed
+OPS00923,2026-01-26,Operations,Team A,14,1,13,On Time
+OPS00924,2026-03-22,Operations,Team C,64,29,35,Delayed
+OPS00925,2026-02-23,Customer Support,Team A,58,37,21,On Time
+OPS00926,2026-03-28,Operations,Team C,70,56,14,Delayed
+OPS00927,2026-02-22,Operations,Team B,23,0,23,On Time
+OPS00928,2026-01-20,Billing,Team A,73,16,57,Delayed
+OPS00929,2026-01-29,Billing,Team C,30,7,23,On Time
+OPS00930,2026-02-02,Billing,Team B,19,13,6,On Time
+OPS00931,2026-01-25,Technical Support,Team C,30,26,4,On Time
+OPS00932,2026-03-09,Customer Support,Team C,10,9,1,Delayed
+OPS00933,2026-03-04,Customer Support,Team B,22,7,15,Delayed
+OPS00934,2026-03-23,Customer Support,Team B,40,17,23,On Time
+OPS00935,2026-03-03,Billing,Team B,66,25,41,On Time
+OPS00936,2026-01-10,Customer Support,Team C,27,20,7,Delayed
+OPS00937,2026-02-06,Technical Support,Team A,21,14,7,On Time
+OPS00938,2026-01-28,Operations,Team B,60,58,2,On Time
+OPS00939,2026-01-08,Customer Support,Team C,22,19,3,Delayed
+OPS00940,2026-03-31,Customer Support,Team A,67,60,7,On Time
+OPS00941,2026-01-26,Billing,Team C,70,57,13,On Time
+OPS00942,2026-01-24,Technical Support,Team B,35,27,8,Delayed
+OPS00943,2026-01-08,Technical Support,Team B,64,37,27,Delayed
+OPS00944,2026-03-16,Operations,Team A,28,2,26,On Time
+OPS00945,2026-01-02,Billing,Team B,63,2,61,Delayed
+OPS00946,2026-03-31,Technical Support,Team A,74,13,61,Delayed
+OPS00947,2026-01-25,Technical Support,Team B,21,18,3,Delayed
+OPS00948,2026-03-19,Operations,Team C,50,34,16,Delayed
+OPS00949,2026-03-14,Billing,Team B,48,19,29,On Time
+OPS00950,2026-02-13,Customer Support,Team A,79,25,54,Delayed
+OPS00951,2026-01-28,Operations,Team B,29,2,27,Delayed
+OPS00952,2026-02-16,Billing,Team C,54,35,19,Delayed
+OPS00953,2026-02-06,Operations,Team A,49,24,25,On Time
+OPS00954,2026-02-01,Operations,Team B,57,4,53,Delayed
+OPS00955,2026-02-28,Customer Support,Team A,60,7,53,On Time
+OPS00956,2026-03-11,Billing,Team A,40,0,40,Delayed
+OPS00957,2026-03-23,Technical Support,Team A,26,6,20,Delayed
+OPS00958,2026-03-28,Technical Support,Team A,40,0,40,Delayed
+OPS00959,2026-02-03,Customer Support,Team A,37,10,27,Delayed
+OPS00960,2026-03-16,Billing,Team C,75,8,67,Delayed
+OPS00961,2026-02-28,Customer Support,Team B,29,8,21,On Time
+OPS00962,2026-02-05,Operations,Team C,74,53,21,Delayed
+OPS00963,2026-02-02,Operations,Team C,69,13,56,Delayed
+OPS00964,2026-01-30,Technical Support,Team C,71,22,49,Delayed
+OPS00965,2026-01-03,Technical Support,Team C,23,9,14,On Time
+OPS00966,2026-03-31,Operations,Team C,37,30,7,On Time
+OPS00967,2026-01-11,Technical Support,Team C,56,9,47,Delayed
+OPS00968,2026-03-02,Technical Support,Team B,15,0,15,Delayed
+OPS00969,2026-02-05,Billing,Team A,23,11,12,Delayed
+OPS00970,2026-03-04,Operations,Team B,33,30,3,Delayed
+OPS00971,2026-01-12,Customer Support,Team B,31,3,28,On Time
+OPS00972,2026-02-22,Customer Support,Team A,67,16,51,Delayed
+OPS00973,2026-02-12,Technical Support,Team B,55,29,26,On Time
+OPS00974,2026-01-17,Billing,Team A,59,50,9,Delayed
+OPS00975,2026-02-02,Operations,Team C,16,0,16,Delayed
+OPS00976,2026-03-09,Customer Support,Team B,68,21,47,On Time
+OPS00977,2026-01-12,Technical Support,Team A,38,29,9,Delayed
+OPS00978,2026-03-27,Operations,Team B,50,28,22,On Time
+OPS00979,2026-03-22,Billing,Team A,62,11,51,Delayed
+OPS00980,2026-02-18,Technical Support,Team C,28,24,4,Delayed
+OPS00981,2026-02-12,Billing,Team A,25,12,13,On Time
+OPS00982,2026-01-02,Billing,Team C,18,11,7,On Time
+OPS00983,2026-01-11,Operations,Team A,48,33,15,Delayed
+OPS00984,2026-03-01,Customer Support,Team B,22,14,8,On Time
+OPS00985,2026-03-11,Technical Support,Team A,50,28,22,Delayed
+OPS00986,2026-01-19,Billing,Team B,65,23,42,On Time
+OPS00987,2026-03-19,Billing,Team B,45,40,5,On Time
+OPS00988,2026-03-18,Technical Support,Team C,19,6,13,On Time
+OPS00989,2026-01-31,Operations,Team B,73,60,13,On Time
+OPS00990,2026-02-21,Technical Support,Team C,37,18,19,On Time
+OPS00991,2026-02-15,Billing,Team C,53,11,42,On Time
+OPS00992,2026-03-18,Operations,Team B,35,2,33,On Time
+OPS00993,2026-02-10,Technical Support,Team A,19,8,11,On Time
+OPS00994,2026-03-25,Technical Support,Team C,79,74,5,On Time
+OPS00995,2026-01-29,Operations,Team B,50,42,8,Delayed
+OPS00996,2026-02-24,Billing,Team A,12,5,7,Delayed
+OPS00997,2026-03-15,Customer Support,Team A,15,6,9,Delayed
+OPS00998,2026-01-30,Customer Support,Team B,29,14,15,On Time
+OPS00999,2026-02-19,Customer Support,Team B,75,33,42,Delayed
+OPS01000,2026-01-11,Billing,Team B,29,20,9,On Time
+OPS01001,2026-01-20,Customer Support,Team A,21,11,10,On Time
+OPS01002,2026-02-26,Operations,Team C,67,16,51,On Time
+OPS01003,2026-01-12,Technical Support,Team A,27,13,14,On Time
+OPS01004,2026-02-19,Customer Support,Team B,38,33,5,Delayed
+OPS01005,2026-03-25,Operations,Team B,60,47,13,Delayed
+OPS01006,2026-02-17,Billing,Team B,62,34,28,On Time
+OPS01007,2026-02-03,Customer Support,Team C,77,24,53,Delayed
+OPS01008,2026-01-18,Customer Support,Team B,36,25,11,Delayed
+OPS01009,2026-01-14,Billing,Team B,10,3,7,Delayed
+OPS01010,2026-03-19,Billing,Team C,35,34,1,On Time
+OPS01011,2026-01-01,Operations,Team C,60,36,24,On Time
+OPS01012,2026-03-21,Operations,Team C,10,8,2,Delayed
+OPS01013,2026-02-06,Operations,Team A,13,2,11,Delayed
+OPS01014,2026-01-27,Billing,Team A,13,0,13,On Time
+OPS01015,2026-02-01,Operations,Team C,42,17,25,Delayed
+OPS01016,2026-03-01,Operations,Team A,11,10,1,Delayed
+OPS01017,2026-02-04,Operations,Team C,14,7,7,Delayed
+OPS01018,2026-02-15,Customer Support,Team C,76,21,55,On Time
+OPS01019,2026-03-07,Operations,Team C,60,47,13,Delayed
+OPS01020,2026-01-03,Customer Support,Team C,73,19,54,On Time
+OPS01021,2026-02-13,Billing,Team C,45,5,40,On Time
+OPS01022,2026-02-28,Billing,Team C,69,48,21,Delayed
+OPS01023,2026-02-19,Operations,Team A,24,6,18,Delayed
+OPS01024,2026-01-11,Customer Support,Team B,74,63,11,On Time
+OPS01025,2026-01-21,Billing,Team C,50,16,34,On Time
+OPS01026,2026-03-31,Billing,Team B,14,5,9,On Time
+OPS01027,2026-01-20,Billing,Team C,67,33,34,On Time
+OPS01028,2026-01-17,Operations,Team A,52,24,28,On Time
+OPS01029,2026-03-18,Customer Support,Team C,69,40,29,On Time
+OPS01030,2026-01-08,Operations,Team A,36,13,23,Delayed
+OPS01031,2026-03-17,Technical Support,Team B,24,12,12,Delayed
+OPS01032,2026-03-26,Technical Support,Team B,15,7,8,On Time
+OPS01033,2026-02-12,Technical Support,Team C,76,54,22,On Time
+OPS01034,2026-02-14,Customer Support,Team C,36,22,14,Delayed
+OPS01035,2026-02-17,Customer Support,Team C,59,56,3,Delayed
+OPS01036,2026-02-14,Customer Support,Team C,65,19,46,Delayed
+OPS01037,2026-02-22,Billing,Team B,78,46,32,On Time
+OPS01038,2026-03-14,Technical Support,Team B,35,23,12,Delayed
+OPS01039,2026-03-02,Operations,Team A,32,24,8,Delayed
+OPS01040,2026-02-12,Operations,Team C,58,21,37,Delayed
+OPS01041,2026-03-07,Technical Support,Team A,23,13,10,Delayed
+OPS01042,2026-02-08,Technical Support,Team A,67,59,8,Delayed
+OPS01043,2026-03-02,Billing,Team C,55,12,43,Delayed
+OPS01044,2026-03-01,Billing,Team C,64,8,56,Delayed
+OPS01045,2026-02-21,Billing,Team C,64,14,50,Delayed
+OPS01046,2026-03-07,Operations,Team A,67,12,55,On Time
+OPS01047,2026-03-13,Customer Support,Team B,56,7,49,Delayed
+OPS01048,2026-02-19,Technical Support,Team C,66,24,42,On Time
+OPS01049,2026-03-23,Billing,Team C,69,42,27,On Time
+OPS01050,2026-02-01,Billing,Team C,41,35,6,Delayed
+OPS01051,2026-01-19,Customer Support,Team B,66,25,41,Delayed
+OPS01052,2026-01-30,Technical Support,Team A,60,48,12,Delayed
+OPS01053,2026-03-15,Technical Support,Team C,69,20,49,On Time
+OPS01054,2026-03-12,Technical Support,Team A,47,37,10,Delayed
+OPS01055,2026-03-06,Technical Support,Team B,37,29,8,On Time
+OPS01056,2026-03-25,Operations,Team B,54,47,7,Delayed
+OPS01057,2026-03-22,Customer Support,Team B,70,36,34,Delayed
+OPS01058,2026-01-02,Operations,Team C,28,23,5,On Time
+OPS01059,2026-01-29,Billing,Team C,52,37,15,Delayed
+OPS01060,2026-01-30,Operations,Team A,25,19,6,Delayed
+OPS01061,2026-02-25,Billing,Team C,32,30,2,On Time
+OPS01062,2026-01-29,Customer Support,Team B,70,55,15,Delayed
+OPS01063,2026-01-14,Billing,Team B,36,5,31,On Time
+OPS01064,2026-01-08,Billing,Team B,69,31,38,Delayed
+OPS01065,2026-02-11,Technical Support,Team B,71,71,0,On Time
+OPS01066,2026-03-23,Technical Support,Team B,65,53,12,Delayed
+OPS01067,2026-02-14,Customer Support,Team A,42,22,20,On Time
+OPS01068,2026-01-25,Operations,Team C,58,56,2,Delayed
+OPS01069,2026-03-31,Operations,Team A,37,23,14,Delayed
+OPS01070,2026-02-19,Billing,Team B,60,10,50,Delayed
+OPS01071,2026-01-31,Customer Support,Team C,67,47,20,On Time
+OPS01072,2026-03-24,Billing,Team A,55,19,36,Delayed
+OPS01073,2026-01-06,Technical Support,Team A,73,53,20,Delayed
+OPS01074,2026-03-22,Operations,Team C,76,2,74,Delayed
+OPS01075,2026-02-16,Technical Support,Team C,41,12,29,On Time
+OPS01076,2026-02-21,Customer Support,Team B,79,55,24,On Time
+OPS01077,2026-01-28,Technical Support,Team B,24,23,1,On Time
+OPS01078,2026-02-09,Technical Support,Team A,35,7,28,On Time
+OPS01079,2026-02-02,Technical Support,Team C,61,14,47,Delayed
+OPS01080,2026-03-31,Operations,Team C,52,42,10,Delayed
+OPS01081,2026-02-08,Customer Support,Team B,65,21,44,Delayed
+OPS01082,2026-03-05,Customer Support,Team A,17,1,16,On Time
+OPS01083,2026-01-15,Operations,Team A,25,22,3,On Time
+OPS01084,2026-01-11,Billing,Team C,21,12,9,On Time
+OPS01085,2026-02-01,Customer Support,Team C,37,14,23,On Time
+OPS01086,2026-02-01,Customer Support,Team C,11,11,0,On Time
+OPS01087,2026-01-20,Technical Support,Team C,21,2,19,Delayed
+OPS01088,2026-01-11,Billing,Team A,60,57,3,Delayed
+OPS01089,2026-02-02,Technical Support,Team A,59,3,56,Delayed
+OPS01090,2026-03-02,Customer Support,Team B,65,6,59,On Time
+OPS01091,2026-03-28,Operations,Team C,14,14,0,Delayed
+OPS01092,2026-02-23,Technical Support,Team B,75,69,6,On Time
+OPS01093,2026-01-10,Billing,Team B,36,29,7,Delayed
+OPS01094,2026-02-28,Technical Support,Team B,52,30,22,On Time
+OPS01095,2026-01-23,Technical Support,Team B,69,38,31,Delayed
+OPS01096,2026-03-15,Customer Support,Team B,41,34,7,On Time
+OPS01097,2026-03-15,Operations,Team A,25,6,19,Delayed
+OPS01098,2026-02-13,Technical Support,Team B,14,13,1,Delayed
+OPS01099,2026-02-27,Technical Support,Team C,19,1,18,Delayed
+OPS01100,2026-03-18,Billing,Team A,75,73,2,Delayed
+OPS01101,2026-03-17,Technical Support,Team C,11,5,6,On Time
+OPS01102,2026-02-14,Technical Support,Team B,61,40,21,Delayed
+OPS01103,2026-03-30,Billing,Team C,11,1,10,Delayed
+OPS01104,2026-02-06,Customer Support,Team B,45,31,14,On Time
+OPS01105,2026-02-22,Technical Support,Team B,48,23,25,On Time
+OPS01106,2026-02-08,Billing,Team B,58,55,3,Delayed
+OPS01107,2026-03-21,Operations,Team C,33,7,26,On Time
+OPS01108,2026-03-17,Customer Support,Team C,73,36,37,On Time
+OPS01109,2026-01-17,Technical Support,Team B,67,52,15,On Time
+OPS01110,2026-01-24,Billing,Team B,12,10,2,On Time
+OPS01111,2026-03-26,Customer Support,Team A,66,20,46,On Time
+OPS01112,2026-01-12,Billing,Team B,19,16,3,On Time
+OPS01113,2026-01-16,Operations,Team A,37,29,8,On Time
+OPS01114,2026-03-10,Customer Support,Team B,19,10,9,Delayed
+OPS01115,2026-02-17,Customer Support,Team A,64,50,14,Delayed
+OPS01116,2026-02-07,Billing,Team B,65,44,21,Delayed
+OPS01117,2026-02-12,Customer Support,Team C,45,22,23,Delayed
+OPS01118,2026-01-09,Operations,Team B,20,9,11,On Time
+OPS01119,2026-03-07,Technical Support,Team C,67,61,6,Delayed
+OPS01120,2026-02-14,Technical Support,Team C,31,1,30,Delayed
+OPS01121,2026-02-19,Billing,Team C,75,72,3,Delayed
+OPS01122,2026-01-02,Technical Support,Team A,32,17,15,Delayed
+OPS01123,2026-02-10,Operations,Team C,64,35,29,On Time
+OPS01124,2026-03-21,Technical Support,Team C,75,18,57,Delayed
+OPS01125,2026-02-17,Technical Support,Team B,37,9,28,Delayed
+OPS01126,2026-02-15,Billing,Team A,19,5,14,On Time
+OPS01127,2026-02-10,Billing,Team A,44,27,17,Delayed
+OPS01128,2026-03-06,Customer Support,Team B,54,25,29,Delayed
+OPS01129,2026-03-03,Customer Support,Team A,74,15,59,On Time
+OPS01130,2026-03-20,Customer Support,Team B,13,10,3,On Time
+OPS01131,2026-01-21,Billing,Team A,22,0,22,Delayed
+OPS01132,2026-02-03,Billing,Team C,48,17,31,On Time
+OPS01133,2026-02-20,Technical Support,Team B,76,76,0,On Time
+OPS01134,2026-02-09,Billing,Team B,28,6,22,Delayed
+OPS01135,2026-03-05,Customer Support,Team A,12,1,11,On Time
+OPS01136,2026-02-23,Customer Support,Team A,16,9,7,On Time
+OPS01137,2026-02-11,Billing,Team A,36,12,24,Delayed
+OPS01138,2026-03-14,Technical Support,Team B,22,1,21,Delayed
+OPS01139,2026-02-23,Customer Support,Team B,15,14,1,On Time
+OPS01140,2026-03-09,Billing,Team B,29,7,22,Delayed
+OPS01141,2026-02-12,Customer Support,Team C,41,14,27,On Time
+OPS01142,2026-03-07,Operations,Team A,34,8,26,On Time
+OPS01143,2026-03-27,Technical Support,Team A,24,3,21,Delayed
+OPS01144,2026-01-08,Operations,Team B,10,9,1,Delayed
+OPS01145,2026-02-11,Operations,Team A,76,69,7,Delayed
+OPS01146,2026-02-06,Operations,Team C,23,9,14,Delayed
+OPS01147,2026-01-26,Technical Support,Team B,10,0,10,On Time
+OPS01148,2026-01-18,Customer Support,Team C,47,46,1,On Time
+OPS01149,2026-02-22,Customer Support,Team B,28,11,17,On Time
+OPS01150,2026-01-02,Technical Support,Team A,16,16,0,Delayed
+OPS01151,2026-01-07,Billing,Team A,64,3,61,On Time
+OPS01152,2026-01-31,Billing,Team B,29,22,7,On Time
+OPS01153,2026-01-29,Customer Support,Team C,13,2,11,Delayed
+OPS01154,2026-03-30,Operations,Team A,15,7,8,Delayed
+OPS01155,2026-01-27,Technical Support,Team A,46,1,45,Delayed
+OPS01156,2026-03-29,Customer Support,Team B,64,7,57,On Time
+OPS01157,2026-02-13,Customer Support,Team C,10,1,9,On Time
+OPS01158,2026-02-20,Billing,Team B,15,0,15,On Time
+OPS01159,2026-03-03,Operations,Team B,56,7,49,On Time
+OPS01160,2026-02-21,Customer Support,Team C,21,6,15,On Time
+OPS01161,2026-02-12,Billing,Team C,50,32,18,Delayed
+OPS01162,2026-02-08,Operations,Team A,14,0,14,Delayed
+OPS01163,2026-01-26,Operations,Team A,58,28,30,On Time
+OPS01164,2026-03-15,Technical Support,Team A,65,57,8,On Time
+OPS01165,2026-02-09,Operations,Team C,10,0,10,Delayed
+OPS01166,2026-01-16,Billing,Team A,45,26,19,Delayed
+OPS01167,2026-03-05,Billing,Team C,73,64,9,On Time
+OPS01168,2026-01-20,Operations,Team A,36,9,27,On Time
+OPS01169,2026-02-03,Technical Support,Team C,71,57,14,Delayed
+OPS01170,2026-02-01,Billing,Team C,56,21,35,Delayed
+OPS01171,2026-03-05,Technical Support,Team B,31,27,4,On Time
+OPS01172,2026-01-01,Technical Support,Team C,39,35,4,Delayed
+OPS01173,2026-02-16,Billing,Team A,11,7,4,On Time
+OPS01174,2026-01-12,Billing,Team A,51,20,31,Delayed
+OPS01175,2026-01-11,Billing,Team B,25,18,7,On Time
+OPS01176,2026-03-07,Technical Support,Team B,30,27,3,Delayed
+OPS01177,2026-01-08,Billing,Team C,50,41,9,Delayed
+OPS01178,2026-02-14,Customer Support,Team A,63,33,30,Delayed
+OPS01179,2026-02-13,Billing,Team C,76,49,27,Delayed
+OPS01180,2026-01-03,Customer Support,Team A,63,17,46,On Time
+OPS01181,2026-01-25,Operations,Team C,34,16,18,Delayed
+OPS01182,2026-01-31,Customer Support,Team A,30,13,17,Delayed
+OPS01183,2026-03-10,Operations,Team C,28,1,27,Delayed
+OPS01184,2026-03-23,Billing,Team A,60,14,46,On Time
+OPS01185,2026-01-26,Customer Support,Team C,74,46,28,On Time
+OPS01186,2026-01-25,Customer Support,Team C,69,36,33,On Time
+OPS01187,2026-03-10,Technical Support,Team B,13,5,8,Delayed
+OPS01188,2026-01-05,Billing,Team A,51,11,40,Delayed
+OPS01189,2026-01-06,Billing,Team A,66,54,12,Delayed
+OPS01190,2026-02-20,Billing,Team B,67,0,67,Delayed
+OPS01191,2026-02-24,Billing,Team B,51,13,38,Delayed
+OPS01192,2026-02-22,Billing,Team B,61,29,32,Delayed
+OPS01193,2026-02-24,Billing,Team C,64,38,26,Delayed
+OPS01194,2026-02-04,Billing,Team C,40,12,28,Delayed
+OPS01195,2026-02-04,Customer Support,Team A,59,58,1,Delayed
+OPS01196,2026-01-22,Customer Support,Team B,55,8,47,On Time
+OPS01197,2026-01-27,Billing,Team A,15,2,13,On Time
+OPS01198,2026-03-27,Technical Support,Team A,70,8,62,Delayed
+OPS01199,2026-03-29,Customer Support,Team B,50,17,33,Delayed
+OPS01200,2026-02-27,Billing,Team A,56,35,21,Delayed
